@@ -72,6 +72,8 @@ Bir NandGame seviyesine karşılık gelmeyen ama derslerle birlikte büyüyen ş
 
 > 🧪 **Laboratuvar:** [sitede](https://waitasec137.github.io/nand2shell/laboratuvar.html) — okunmak için değil, kurcalanmak için yazılan sayfalar.
 
+> 🗃️ **Ekstralar:** [ekstralar/](./ekstralar/README.md) — repo NandGame'e odaklanmadan önceki seriler: x86 Assembly, Binary Exploitation, Web Güvenliği, Linux komutları, Leviathan, kriptografi, yazılım katmanındaki CWE'ler ve OverTheWire çözümleri. Yalnızca repoda, sitede yok.
+
 NandGame'in ötesine geçen konular, örneğin gerçek bir işlemcinin assembly'si, derslerin
 içine karışmaz; zamanı gelince burada kendi başlıklarıyla yer alır.
 
